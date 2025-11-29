@@ -1,4 +1,5 @@
-massage="Привет,Мир!"
-print (massage)
-result=2+2
-print (result)
+massage="Привет всем!"
+print(massage)
+
+result=3-2
+print(result)
